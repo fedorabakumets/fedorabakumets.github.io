@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://fedorabakumets.github.io/mtproto-swagger/sitemap.xml
